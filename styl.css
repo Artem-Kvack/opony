@@ -1,0 +1,62 @@
+* {
+    font-family: Trebuchet MS;
+    margin: 0;
+    padding: 0;
+}
+.blok_boczny {
+ 
+    background-color: #C5CAE9;
+    width: 40%;
+    height: 600px;
+    overflow: auto;
+    float: left;
+   
+    
+}
+.boczny_div {
+   text-align: left;
+   background-color: #9fa8da;
+   margin: 40px;
+   border: 2px dotted #283593;
+   border-radius: 30px;
+   
+}
+.boczny_cena {
+    text-align: left;
+    background-color: #6982ff;
+    color: white;
+    width: 100%;
+}
+.sekcja_1, .sekcja_2 {
+    width: 60%;
+    height: 300px;
+    float: left;
+}
+.sekcja_1 {
+    background-color:  #9FA8DA;
+}
+.sekcja_1 img {
+    height: 250px;
+    float: left;
+}
+.sekcja_1 p, .sekcja_1 h2 {
+    
+    margin-bottom: 10px;
+    text-align: center;
+}
+.sekcja_2 {
+    background-color:   #7986CB;
+}
+.sekcja_2 h2, .sekcja_2 p {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.blok-stopki {
+     background-color:  #283593;
+     clear: both;
+}
+.blok-stopki p {
+    text-align: left;
+    color: white;
+    padding: 20px;
+}
